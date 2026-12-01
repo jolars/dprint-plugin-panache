@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.6.1](https://github.com/jolars/dprint-plugin-panache/compare/v1.6.0...v1.6.1) (2026-12-01)
+
+### Bug Fixes
+
+- support `dprint-core` 0.78 plugin metadata ([`52e0f86`](https://github.com/jolars/dprint-plugin-panache/commit/52e0f869e352938650fc034d09c56fa595c67f60)), refs [#49](https://github.com/jolars/dprint-plugin-panache/issues/49)
+
 ## [1.6.0](https://github.com/jolars/dprint-plugin-panache/compare/v1.5.0...v1.6.0) (2026-11-27)
 
 ### Features
