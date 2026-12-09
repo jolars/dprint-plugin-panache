@@ -1,15 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:recommended"
-  ],
-  "ignorePresets": [
-    ":semanticPrefixFixDepsChoreOthers"
-  ],
-  "enabledManagers": [
-    "cargo",
-    "github-actions"
-  ],
+  "extends": ["config:recommended"],
+  "enabledManagers": ["cargo", "github-actions"],
   "platformAutomerge": true,
   "automergeType": "pr",
   "automergeStrategy": "squash",
@@ -19,47 +11,27 @@
   },
   "packageRules": [
     {
-      "matchManagers": [
-        "github-actions"
-      ],
-      "matchUpdateTypes": [
-        "minor",
-        "patch"
-      ],
+      "matchManagers": ["github-actions"],
+      "matchUpdateTypes": ["minor", "patch"],
       "matchIsBreaking": false,
       "groupName": "GitHub Actions dependencies"
     },
     {
-      "matchManagers": [
-        "cargo"
-      ],
-      "matchUpdateTypes": [
-        "minor",
-        "patch"
-      ],
+      "matchManagers": ["cargo"],
+      "matchUpdateTypes": ["minor", "patch"],
       "matchIsBreaking": false,
       "groupName": "Cargo dependencies"
     },
     {
-      "matchUpdateTypes": [
-        "major",
-        "minor",
-        "patch"
-      ],
+      "matchUpdateTypes": ["major", "minor", "patch"],
       "automerge": true,
-      "assignees": [
-        "jolars"
-      ],
+      "assignees": ["jolars"],
       "assignAutomerge": false
     },
     {
       "description": "The dedicated formatter bump workflow handles updates that require a plugin release.",
-      "matchManagers": [
-        "cargo"
-      ],
-      "matchPackageNames": [
-        "panache-formatter"
-      ],
+      "matchManagers": ["cargo"],
+      "matchPackageNames": ["panache-formatter"],
       "enabled": false
     }
   ]
