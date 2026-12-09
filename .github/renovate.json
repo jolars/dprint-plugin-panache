@@ -15,7 +15,7 @@
       "matchManagers": ["cargo"],
       "matchPackageNames": ["panache-formatter"],
       "rangeStrategy": "bump",
-      "automerge": false,
+      "platformAutomerge": false,
       "semanticCommitScope": "",
       "semanticCommitType": "feat"
     },
