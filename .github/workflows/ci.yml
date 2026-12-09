@@ -35,6 +35,9 @@ jobs:
             --release \
             --target wasm32-unknown-unknown
 
+      - name: Check configuration schema
+        run: cargo test --locked
+
       - name: Install dprint
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

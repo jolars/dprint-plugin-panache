@@ -7,13 +7,23 @@
       "matchManagers": ["cargo"],
       "matchUpdateTypes": ["minor", "patch"],
       "matchIsBreaking": false,
-      "groupName": "Cargo dependencies"
+      "groupName": "Cargo dependencies",
+      "matchPackageNames": ["!panache-formatter"]
     },
     {
-      "description": "The dedicated formatter bump workflow handles updates that require a plugin release.",
+      "description": "Formatter updates trigger plugin releases through Versionary.",
       "matchManagers": ["cargo"],
       "matchPackageNames": ["panache-formatter"],
-      "enabled": false
+      "rangeStrategy": "bump",
+      "automerge": false,
+      "semanticCommitScope": "",
+      "semanticCommitType": "feat"
+    },
+    {
+      "matchManagers": ["cargo"],
+      "matchPackageNames": ["panache-formatter"],
+      "matchUpdateTypes": ["patch"],
+      "semanticCommitType": "fix"
     }
   ]
 }
