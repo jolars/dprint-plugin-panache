@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.6.2](https://github.com/jolars/dprint-plugin-panache/compare/v1.6.1...v1.6.2) (2026-12-09)
+
+### Bug Fixes
+
+- update rust crate panache-formatter to 0.31.1 (#55) ([`7b19a06`](https://github.com/jolars/dprint-plugin-panache/commit/7b19a0625a51eec708dfc87204d033dcd8bcaf5c))
+
 ## [1.6.1](https://github.com/jolars/dprint-plugin-panache/compare/v1.6.0...v1.6.1) (2026-12-01)
 
 ### Bug Fixes
