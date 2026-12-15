@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.7.0](https://github.com/jolars/dprint-plugin-panache/compare/v1.6.2...v1.7.0) (2026-12-15)
+
+### Features
+
+- support Panache 0.32 wrapping modes ([`d0cee1c`](https://github.com/jolars/dprint-plugin-panache/commit/d0cee1c7c16e76a0cd36f02e05048d5bb1a8c8f8)), refs [#57](https://github.com/jolars/dprint-plugin-panache/issues/57)
+
 ## [1.6.2](https://github.com/jolars/dprint-plugin-panache/compare/v1.6.1...v1.6.2) (2026-12-09)
 
 ### Bug Fixes
