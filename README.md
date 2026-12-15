@@ -42,7 +42,7 @@ Configure under the `panache` key in `dprint.json`. Supported keys:
 | Key                  | Values                                                               | Default     |
 | -------------------- | -------------------------------------------------------------------- | ----------- |
 | `flavor`             | `pandoc`, `quarto`, `rmarkdown`, `gfm`, `commonmark`, `multimarkdown` | `pandoc`    |
-| `wrap`               | `reflow`, `preserve`, `sentence`, `semantic`                         | `reflow`    |
+| `wrap`               | `reflow`, `preserve`, `sentence`, `sentence-wrap`, `semantic`, `semantic-wrap` | `reflow`    |
 | `blankLines`         | `collapse`, `preserve`                                               | `collapse`  |
 | `mathIndent`         | integer (spaces to indent display-math content)                      | `2`         |
 | `mathDelimiterStyle` | `preserve`, `dollars`, `backslash`                                   | `preserve`  |

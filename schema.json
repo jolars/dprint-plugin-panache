@@ -118,9 +118,19 @@
           ]
         },
         {
+          "description": "Start each sentence on a new line and wrap overlong lines.",
+          "type": "string",
+          "const": "sentence-wrap"
+        },
+        {
           "description": "Preserve existing soft line breaks AND add breaks at sentence\nboundaries (semantic line breaks; see <https://sembr.org/>).",
           "type": "string",
           "const": "semantic"
+        },
+        {
+          "description": "Preserve soft line breaks, add sentence breaks, and wrap overlong lines.",
+          "type": "string",
+          "const": "semantic-wrap"
         }
       ]
     },

@@ -105,12 +105,14 @@ fn parse_wrap(value: &str, diagnostics: &mut Vec<ConfigurationDiagnostic>) -> Op
         "preserve" => Some(WrapMode::Preserve),
         "reflow" => Some(WrapMode::Reflow),
         "sentence" => Some(WrapMode::Sentence),
+        "sentence-wrap" => Some(WrapMode::SentenceWrap),
         "semantic" => Some(WrapMode::Semantic),
+        "semantic-wrap" => Some(WrapMode::SemanticWrap),
         other => {
             diagnostics.push(ConfigurationDiagnostic {
                 property_name: "wrap".to_string(),
                 message: format!(
-                    "Unknown wrap mode '{other}'. Expected one of: preserve, reflow, sentence, semantic."
+                    "Unknown wrap mode '{other}'. Expected one of: preserve, reflow, sentence, sentence-wrap, semantic, semantic-wrap."
                 ),
             });
             Some(WrapMode::Reflow)
@@ -500,7 +502,9 @@ mod schema_tests {
             "multimarkdown",
             "reflow",
             "sentence",
+            "sentence-wrap",
             "semantic",
+            "semantic-wrap",
             "collapse",
             "dollars",
             "backslash",
