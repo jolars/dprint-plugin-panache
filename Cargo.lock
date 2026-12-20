@@ -156,9 +156,9 @@ dependencies = [
 
 [[package]]
 name = "panache-formatter"
-version = "0.32.0"
+version = "0.32.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "958828c6f05cbd3690362edd18cd661f992e793e3ddca82cb74ae8d9cd51eb7c"
+checksum = "e7ccf9c03e043c6eedd48b29f4733070cea11fe706cf45d27ac7c798c83866bb"
 dependencies = [
  "log",
  "panache-parser",
@@ -171,9 +171,9 @@ dependencies = [
 
 [[package]]
 name = "panache-parser"
-version = "0.38.0"
+version = "0.38.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "468c4f13b568aa411895ed2fb877738d51865148c90efe8dd0d24ffb632a97a4"
+checksum = "f02258daafa09fda6f4eb4567a46e814e7f0a97b118e64d2a6ce5edc9833df3e"
 dependencies = [
  "entities",
  "log",
